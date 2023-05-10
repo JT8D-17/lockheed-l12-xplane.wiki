@@ -1,1 +1,1 @@
-Welcome to the lockheed-l12-xplane wiki!
+See the menu to the right for subpages.
