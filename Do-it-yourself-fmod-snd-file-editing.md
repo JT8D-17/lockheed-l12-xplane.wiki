@@ -25,6 +25,10 @@ Hints:
 
 &nbsp;
 
+![image](https://github.com/JT8D-17/lockheed-l12-xplane/assets/36554499/2f546132-f8f2-4850-b8f9-c8c0064606d2)
+
+&nbsp;
+
 ![image](https://github.com/JT8D-17/lockheed-l12-xplane/assets/36554499/8fd04e53-0713-4c30-9cad-c5d01a49778a)
 
 
