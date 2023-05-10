@@ -2,9 +2,10 @@ Due to licensing issues, my modified and bugfixed fmod .snd file can not be incl
 
 The images below show the differences between the original _L-12a.snd_ file (left side) and my modified _L12a_XP12.snd_ file (right side)  from the v2.0.0 download.
 
-To find the correct position in the file for the modified or added entries, use the sourrounding entries for orientation.
-
-Some of the entries are from _L12a_vintage.snd_ from the v2.0.0 download and cna therefore be copied and pasted from there to save you the typing.
+Hints:
+* To find the correct position in the file for the modified or added entries, use the sourrounding entries for orientation.
+* Some of the entries are from _L12a_vintage.snd_ from the v2.0.0 download and cna therefore be copied and pasted from there to save you the typing.
+* Right-clicking on an image and selecting "Show image in new tab" will show a larger version of the images below (on Firefox at least)
 
 &nbsp;
 
