@@ -5,7 +5,7 @@ The images below show the differences between the original _L-12a.snd_ file (lef
 Hints:
 * Use a better text editor than the default Windows Notepad to do this, like [Notepad++](https://notepad-plus-plus.org/downloads/) or [Notepad2](https://www.flos-freeware.ch/notepad2.html).
 * To find the correct position in the file for the modified or added entries, use the sourrounding entries for orientation.
-* Some of the entries are from _L12a_vintage.snd_ from the v2.0.0 download and cna therefore be copied and pasted from there to save you the typing.
+* Some of the entries are from _L12a_vintage.snd_ from the v2.0.0 download and can therefore be copied and pasted from there to save you the typing.
 * Right-clicking on an image and selecting "Show image in new tab" will show a larger version of the images below (on Firefox at least)
 
 &nbsp;
